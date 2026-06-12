@@ -1,0 +1,26 @@
+{
+  "monsters": [],
+  "attack_key": "2",
+  "loot_key": "4",
+  "start_key": "F8",
+  "stop_key": "F9",
+  "collect_loot": true,
+  "loot_attempts": 5,
+  "tab_interval": 0.3,
+  "combat_wait": 1.0,
+  "hp_check_interval": 0.2,
+  "hp_timeout": 60,
+  "hp_dead_cycles": 5,
+  "ocr_region": null,
+  "hp_region": null,
+  "hp_color_lower": [
+    0,
+    100,
+    0
+  ],
+  "hp_color_upper": [
+    80,
+    255,
+    255
+  ]
+}

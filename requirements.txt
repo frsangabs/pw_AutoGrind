@@ -1,0 +1,21 @@
+# Perfect World Classic Bot — Dependências Python
+# Instale com: pip install -r requirements.txt
+
+# Interface gráfica moderna
+customtkinter>=5.2.2
+
+# Captura de tela e controle de teclado/mouse
+pyautogui>=0.9.54
+
+# Visão computacional e processamento de imagem
+opencv-python>=4.9.0.80
+Pillow>=10.3.0
+
+# OCR
+pytesseract>=0.3.10
+
+# Hotkeys globais
+keyboard>=0.13.5
+
+# NumPy (dependência do OpenCV, incluída explicitamente)
+numpy==1.26.4
