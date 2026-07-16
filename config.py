@@ -16,17 +16,36 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "loot_key": "F",
     "start_key": "F8",
     "stop_key": "F9",
+    "select_target_key": "tab",   # tecla que seleciona o próximo alvo no jogo
+    "start_delay": 3,             # segundos de contagem antes de iniciar (focar o jogo)
+    "key_hold": 0.05,             # tempo que cada tecla fica pressionada (s)
+    "use_keyboard_lib": True,     # usa a lib 'keyboard' (mais confiável em jogos)
     "collect_loot": True,
     "loot_attempts": 5,
+    "loot_interval": 0.7,         # intervalo entre cada tentativa de loot (s)
+    "loot_initial_delay": 0.6,    # espera após a morte para o loot cair no chão (s)
+    "repeat_attack": False,       # se True, re-pressiona o ataque (desligue se a tecla já é macro)
+    "prioritize_current_target": True,  # se já houver alvo vivo (atacante), ataca ele antes de dar TAB
+    "target_alive_pixels": 3,     # nº mínimo de pixels de HP para considerar "alvo vivo selecionado"
     "tab_interval": 0.3,
     "combat_wait": 1.0,
+    "attack_interval": 1.0,       # só usado quando repeat_attack=True
     "hp_check_interval": 0.2,
-    "hp_timeout": 60,
+    "stuck_timeout": 15,          # segundos sem QUEDA de HP → troca de alvo
+    "hp_change_tolerance": 5,     # variação de pixels que conta como "mudança"
+    "hp_timeout": 45,
     "hp_dead_cycles": 5,
+    "hp_smooth_samples": 3,       # nº de leituras p/ mediana (rejeita ruído/outliers)
+    "hp_refill_jump": 25,         # salto de HP p/ cima que indica novo alvo (alvo anterior morreu)
+    "hp_debug": True,             # loga os pixels de HP lidos (para depurar detecção)
     "ocr_region": None,   # {"x": 0, "y": 0, "width": 0, "height": 0}
     "hp_region": None,    # {"x": 0, "y": 0, "width": 0, "height": 0}
-    "hp_color_lower": [0, 100, 0],    # HSV lower bound para barra de HP (verde padrão PW)
-    "hp_color_upper": [80, 255, 255], # HSV upper bound para barra de HP
+    # Barra de HP VERMELHA (padrão do alvo no PW). Vermelho usa duas faixas
+    # de matiz porque "dá a volta" no HSV (perto de 0 e perto de 180).
+    "hp_color_lower": [0, 120, 70],     # faixa 1 (vermelho perto de H=0)
+    "hp_color_upper": [10, 255, 255],
+    "hp_color_lower2": [170, 120, 70],  # faixa 2 (vermelho perto de H=180)
+    "hp_color_upper2": [179, 255, 255],
 }
 
 

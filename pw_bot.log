@@ -1,0 +1,135 @@
+2026-06-11 23:14:15,014 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-11 23:14:15,015 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-11 23:14:19,244 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-11 23:15:12,839 [pw_bot.main] INFO: Interrompido pelo usuário.
+2026-06-11 23:15:12,839 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-11 23:22:46,142 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-11 23:22:46,142 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-11 23:22:49,542 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-11 23:37:52,975 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-11 23:40:49,429 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-11 23:40:49,429 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-11 23:40:49,977 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-11 23:43:26,200 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-12 20:06:30,870 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-12 20:06:30,885 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-12 20:06:35,776 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-12 20:38:22,185 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-12 22:53:46,444 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-12 22:53:46,468 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-12 22:53:51,876 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-12 22:55:51,066 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-12 23:06:58,244 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-12 23:06:58,245 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-12 23:06:58,886 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-12 23:08:34,304 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 16:36:04,880 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 16:36:04,889 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 16:36:06,769 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 16:38:55,210 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 16:55:57,632 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 16:55:57,646 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 16:56:02,948 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 16:59:13,898 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 17:07:52,306 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 17:07:52,335 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 17:07:54,427 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 17:27:29,965 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 17:31:13,978 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 17:31:13,990 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 17:31:16,373 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 18:12:43,561 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 18:14:38,424 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 18:14:38,424 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 18:14:40,730 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 18:33:38,290 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 18:41:44,131 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 18:41:44,131 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 18:41:44,661 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 18:41:44,663 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-27 19:09:54,099 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 19:16:58,045 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 19:16:58,045 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 19:16:58,798 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 19:16:58,801 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-27 19:18:34,814 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 19:27:27,444 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 19:27:27,444 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 19:27:27,934 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 19:27:27,935 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-27 19:28:50,682 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 19:29:59,873 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 19:29:59,873 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 19:30:00,320 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 19:30:00,321 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-27 19:30:26,621 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 19:34:39,087 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 19:34:39,088 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 19:34:39,751 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 19:34:39,752 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-27 19:35:43,378 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 19:38:23,031 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 19:38:23,048 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 19:38:27,253 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 19:38:27,254 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-27 19:38:46,419 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-27 20:02:22,819 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-27 20:02:22,819 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-27 20:02:23,479 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-27 20:02:23,481 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-28 01:24:33,076 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-28 01:24:56,219 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-28 01:24:56,219 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-28 01:25:01,318 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-28 01:25:01,320 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-28 01:25:05,046 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-28 01:25:05,046 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-28 01:25:05,457 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-28 01:25:05,458 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-28 01:25:08,942 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-28 02:46:25,469 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-28 13:11:13,663 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-28 13:11:13,696 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-28 13:11:18,617 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-28 13:11:18,636 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-28 13:11:18,637 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-28 13:11:18,651 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-28 13:11:19,019 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-28 13:11:19,020 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-28 13:11:26,354 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-28 13:45:00,935 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-28 18:43:03,768 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-28 18:43:03,803 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-28 18:43:10,747 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-28 18:43:10,777 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-28 19:05:24,035 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-29 12:54:06,222 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-29 12:54:06,231 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-29 12:54:14,062 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-29 12:54:14,127 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-29 13:39:20,473 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-29 17:57:09,346 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-29 17:57:09,369 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-29 17:57:16,904 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-29 17:57:16,973 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-29 17:59:46,813 [pw_bot.main] INFO: Aplicação encerrada.
+2026-06-29 18:02:24,088 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-06-29 18:02:24,089 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-06-29 18:02:24,688 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-06-29 18:02:24,691 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-06-29 20:41:45,253 [pw_bot.main] INFO: Aplicação encerrada.
+2026-07-04 23:26:36,685 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-07-04 23:26:36,710 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-07-04 23:26:44,858 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-07-04 23:26:44,887 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-07-04 23:36:05,874 [pw_bot.main] INFO: Aplicação encerrada.
+2026-07-04 23:47:54,863 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-07-04 23:47:54,863 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-07-04 23:47:57,238 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-07-04 23:47:57,238 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-07-04 23:59:24,103 [pw_bot.main] INFO: Aplicação encerrada.
+2026-07-04 23:59:28,454 [numexpr.utils] INFO: Note: NumExpr detected 12 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-07-04 23:59:28,454 [numexpr.utils] INFO: NumExpr defaulting to 8 threads.
+2026-07-04 23:59:28,987 [pw_bot.main] INFO: Iniciando Perfect World Classic Bot...
+2026-07-04 23:59:28,987 [pw_bot.main] INFO: Lista de monstros zerada na inicialização.
+2026-07-05 00:40:26,858 [pw_bot.main] INFO: Aplicação encerrada.

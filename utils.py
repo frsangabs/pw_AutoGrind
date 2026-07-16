@@ -15,7 +15,8 @@ class RegionSelector:
     desenhar um retângulo com o mouse. Retorna (x, y, w, h) ou None.
     """
 
-    def __init__(self) -> None:
+    def __init__(self, parent: Optional[tk.Misc] = None) -> None:
+        self.parent = parent
         self.start_x: int = 0
         self.start_y: int = 0
         self.end_x: int = 0
@@ -25,7 +26,15 @@ class RegionSelector:
 
     def select(self) -> Optional[dict]:
         """Exibe a janela de seleção e retorna a região ou None se cancelado."""
-        root = tk.Tk()
+        # IMPORTANTE: quando há uma janela principal (parent), usamos um
+        # Toplevel + wait_window em vez de um novo tk.Tk()/mainloop().
+        # Criar um segundo root Tk com mainloop aninhado corrompe o estado
+        # do interpretador Tcl e faz a janela principal nunca mais voltar.
+        owns_root = self.parent is None
+        if owns_root:
+            root = tk.Tk()
+        else:
+            root = tk.Toplevel(self.parent)
         root.attributes("-fullscreen", True)
         root.attributes("-alpha", 0.25)
         root.attributes("-topmost", True)
@@ -82,7 +91,18 @@ class RegionSelector:
         canvas.bind("<B1-Motion>", on_drag)
         canvas.bind("<ButtonRelease-1>", on_release)
         root.bind("<Escape>", on_escape)
-        root.mainloop()
+
+        if owns_root:
+            root.mainloop()
+        else:
+            # Garante foco/captura de eventos do overlay e bloqueia até fechar,
+            # sem iniciar um segundo mainloop.
+            try:
+                root.grab_set()
+            except tk.TclError:
+                pass
+            root.focus_force()
+            self.parent.wait_window(root)
         return self.result
 
 

@@ -30,6 +30,11 @@ def main() -> None:
     # Carrega configuração persistente
     config = Config()
 
+    # Zera a lista de monstros permitidos a cada inicialização.
+    # O usuário deve capturar o(s) monstro(s) na hora de ligar o bot.
+    config.monsters = []
+    logger.info("Lista de monstros zerada na inicialização.")
+
     # Cria interface gráfica
     app = BotUI(config)
 
@@ -45,8 +50,7 @@ def main() -> None:
 
     # Mensagem inicial no log
     app.log("Sistema iniciado. Configure as regiões antes de usar.")
-    app.log("Tecla de seleção de alvo: TAB (fixo)")
-    app.log(f"Monstros na lista: {len(config.monsters)}")
+    app.log("⚠️ Lista de monstros zerada — capture o(s) alvo(s) antes de iniciar.")
 
     if not config.ocr_region:
         app.log("⚠️  ATENÇÃO: Região OCR não configurada! Configure antes de iniciar o bot.")

@@ -50,10 +50,22 @@ class HPDetector:
             frame_bgr = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
             frame_hsv = cv2.cvtColor(frame_bgr, cv2.COLOR_BGR2HSV)
 
-            lower = np.array(self._cfg.get("hp_color_lower", [0, 100, 0]), dtype=np.uint8)
-            upper = np.array(self._cfg.get("hp_color_upper", [80, 255, 255]), dtype=np.uint8)
-
+            lower = np.array(self._cfg.get("hp_color_lower", [0, 120, 70]), dtype=np.uint8)
+            upper = np.array(self._cfg.get("hp_color_upper", [10, 255, 255]), dtype=np.uint8)
             mask = cv2.inRange(frame_hsv, lower, upper)
+
+            # Faixa secundária opcional — necessária para o VERMELHO, que dá a
+            # volta no matiz HSV (fica tanto perto de 0 quanto perto de 180).
+            lower2 = self._cfg.get("hp_color_lower2")
+            upper2 = self._cfg.get("hp_color_upper2")
+            if lower2 is not None and upper2 is not None:
+                mask2 = cv2.inRange(
+                    frame_hsv,
+                    np.array(lower2, dtype=np.uint8),
+                    np.array(upper2, dtype=np.uint8),
+                )
+                mask = cv2.bitwise_or(mask, mask2)
+
             pixel_count = int(cv2.countNonZero(mask))
             return pixel_count
 

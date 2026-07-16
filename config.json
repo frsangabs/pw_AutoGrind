@@ -1,25 +1,63 @@
 {
-  "monsters": [],
-  "attack_key": "2",
+  "monsters": [
+    "Bi (42) Lobo Sanguindrio)",
+    "MM (43) Cio Selvagem We"
+  ],
+  "attack_key": "f11",
   "loot_key": "4",
-  "start_key": "F8",
-  "stop_key": "F9",
+  "start_key": "7",
+  "stop_key": "8",
+  "select_target_key": "tab",
+  "start_delay": 3,
+  "key_hold": 0.05,
+  "use_keyboard_lib": true,
   "collect_loot": true,
   "loot_attempts": 5,
+  "loot_interval": 0.5,
+  "loot_initial_delay": 0.3,
+  "repeat_attack": true,
+  "prioritize_current_target": true,
+  "target_alive_pixels": 3,
   "tab_interval": 0.3,
   "combat_wait": 1.0,
+  "attack_interval": 1.0,
   "hp_check_interval": 0.2,
-  "hp_timeout": 60,
+  "stuck_timeout": 15,
+  "hp_change_tolerance": 5,
+  "hp_timeout": 45,
   "hp_dead_cycles": 5,
-  "ocr_region": null,
-  "hp_region": null,
+  "hp_smooth_samples": 3,
+  "hp_refill_jump": 25,
+  "hp_debug": true,
+  "ocr_region": {
+    "x": 915,
+    "y": 47,
+    "width": 122,
+    "height": 19
+  },
+  "hp_region": {
+    "x": 894,
+    "y": 30,
+    "width": 204,
+    "height": 25
+  },
   "hp_color_lower": [
     0,
-    100,
-    0
+    120,
+    70
   ],
   "hp_color_upper": [
-    80,
+    10,
+    255,
+    255
+  ],
+  "hp_color_lower2": [
+    170,
+    120,
+    70
+  ],
+  "hp_color_upper2": [
+    179,
     255,
     255
   ]
